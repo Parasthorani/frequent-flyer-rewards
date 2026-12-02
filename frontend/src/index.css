@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --color-sky-950: #0c1929;
+  --color-sky-900: #0f2744;
+  --color-sky-800: #163a5f;
+  --color-accent: #38bdf8;
+  --color-accent-dark: #0ea5e9;
+  --color-gold: #fbbf24;
+  --color-gold-dark: #d97706;
+}
+
+body {
+  @apply bg-sky-950 text-slate-100 font-sans antialiased min-h-screen;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-sky-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-sky-800 rounded-full;
+}

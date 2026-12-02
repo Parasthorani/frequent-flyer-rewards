@@ -1,0 +1,12 @@
+{
+  "name": "frequent-flyer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Frequent Flyer rewards application",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "prisma:generate": "npm run prisma:generate --prefix backend"
+  }
+}

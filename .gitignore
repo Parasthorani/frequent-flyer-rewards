@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+
+# Secrets — real credentials stay on your machine
+.env
+.env.*
+!.env.example
+
+# Local copies made before reorganization
+_backup/
+
+# Logs, IDE settings, database dumps, and operating-system files
+*.log
+*.bak
+*.mdf
+*.ldf
+.vscode/
+.DS_Store
+Thumbs.db
